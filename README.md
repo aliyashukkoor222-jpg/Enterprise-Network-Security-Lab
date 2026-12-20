@@ -228,3 +228,20 @@ Through this project, I gained practical experience in:
 
 \*\*Simulation Tool:\*\* Cisco Packet Tracer
 
+### Switch Port Security
+
+Implemented Cisco Switch Port Security on nine access ports across both switches.
+
+**Security configurations:**
+- Maximum MAC addresses per port: 1
+- Sticky MAC learning: Enabled
+- Violation mode: Restrict
+- Unauthorised MAC traffic: Dropped
+
+**Verification results:**
+- Switch0: 4 protected ports
+- Switch1: 5 protected ports
+- Total protected ports: 9
+- Security violations recorded: 0
+
+This configuration helps prevent unauthorised devices from connecting through protected switch access ports.
