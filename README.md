@@ -245,3 +245,70 @@ Implemented Cisco Switch Port Security on nine access ports across both switches
 - Security violations recorded: 0
 
 This configuration helps prevent unauthorised devices from connecting through protected switch access ports.
+## Technologies Used
+
+- Cisco Packet Tracer
+- Cisco 2911 Router
+- Cisco 2960 Switches
+- VLANs and Trunking
+- Router-on-a-Stick Inter-VLAN Routing
+- DHCP (Dynamic Host Configuration Protocol)
+- DNS (Domain Name System)
+- Extended Access Control Lists (ACLs)
+- Switch Port Security
+- Sticky MAC Address Learning
+
+## Network Services
+
+### DHCP
+Configured five DHCP pools on the router to automatically assign IP addresses to devices across the departmental VLANs.
+
+All eight client PCs successfully received their IP configurations through DHCP.
+
+### DNS
+Configured DNS on the central server.
+
+- DNS Server: 192.168.50.10
+- Domain: server.nexora.local
+- Record: A Record
+
+Verified successful hostname resolution from client PCs.
+
+## Security Implementation
+
+### Access Control Lists
+Implemented extended ACLs to enforce departmental communication restrictions.
+
+| Rule | Source | Destination | Action |
+|---|---|---|---|
+| ACL 101 | HR | Finance | Deny |
+| ACL 102 | Finance | HR | Deny |
+
+Other permitted traffic was tested successfully.
+
+### Switch Port Security
+Configured port security on selected access ports using:
+- Maximum MAC addresses: 1
+- Sticky MAC learning
+- Violation mode: Restrict
+
+Verified zero security violations on the protected ports.
+
+## Network Testing Results
+
+| Test | Result |
+|---|---|
+| DHCP address assignment | PASS |
+| DNS hostname resolution | PASS |
+| Inter-VLAN routing | PASS |
+| HR to Finance restriction | PASS |
+| Finance to HR restriction | PASS |
+| HR to Server connectivity | PASS |
+| IT to Finance connectivity | PASS |
+| Switch port security verification | PASS |
+
+## Project Evidence
+
+Screenshots of the network topology, configurations and verification results are available in:
+
+`docs/screenshots/`
